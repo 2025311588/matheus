@@ -1,0 +1,9 @@
+h1, h2{color:aquamarine;
+text-decoration: underline;}
+body {color:blue;
+font-family:  "Roboto", sans-serif;}
+.a{color:blueviolet}
+.b{color:brown}
+.t{color:black}
+p::first-letter{font-size: 200%;}
+footer{font-size: 11px;}
